@@ -16,7 +16,9 @@
 ## Edit Employee
 ### On clicking the Save button
 
-> "Employee details updated!"
+> Employee details updated for '<`employee.first_name` <`employee.middle_name`> <`employee.last_name`>'!
+
+> Employee details updated for 'Darshan Ajay Pandhi'!
 
 ## Delete
 ### Delete Confirmation Prompt
