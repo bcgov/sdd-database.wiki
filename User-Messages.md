@@ -1,3 +1,5 @@
+# Alerts
+
 ## Add New Employee
 ### Success
 
@@ -21,11 +23,6 @@
 > Employee details updated for 'Darshan Ajay Pandhi'!
 
 ## Delete
-### Delete Confirmation Prompt
-
-> Are you sure you want to delete this employee '<`employee.first_name` <`employee.middle_name`> <`employee.last_name`>'?
-
-> Are you sure you want to delete this employee 'Darshan Ajay Pandhi'?
 
 ### On confirming delete
 
@@ -33,3 +30,26 @@
 
 > Employee 'Darshan Ajay Pandhi' deleted!
  
+
+# Dialog Prompts
+
+### Delete Confirmation Prompt
+
+> Are you sure you want to delete this employee '<`employee.first_name` <`employee.middle_name`> <`employee.last_name`>'?
+
+> Are you sure you want to delete this employee 'Darshan Ajay Pandhi'?
+
+
+# Search Results
+
+## Employee
+
+> <employee.first_name> <employee.middle_name> <employee.last_name> (<employee.employee_id>)
+
+> Darshan Ajay Pandhi (201199)
+
+## Office
+
+> <office_name> (<office_number>)
+
+> Hope (333)
