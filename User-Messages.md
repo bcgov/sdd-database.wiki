@@ -18,11 +18,18 @@
 ## Edit Employee
 ### On clicking the Save button
 
-> Employee details updated for '<`employee.first_name` <`employee.middle_name`> <`employee.last_name`>'!
+> Employee details updated for Employee '<`employee.first_name` <`employee.middle_name`> <`employee.last_name`>'!
 
-> Employee details updated for 'Darshan Ajay Pandhi'!
+> Employee details updated for Employee 'Darshan Ajay Pandhi'!
 
-## Delete
+## Edit Office
+### On clicking the Save button
+
+> Office details updated for Office '<office_name>'!
+
+> Office details updated for Office 'Hope'!
+
+## Delete Employee
 
 ### On confirming delete
 
