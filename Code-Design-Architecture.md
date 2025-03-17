@@ -22,7 +22,8 @@ Summarized below is the code design/architecture followed in this project repo:
    * `/Search`
       * Search
       * FilterTags
-      * SearchResult: _Represents each individual search result card_
+      * SearchResultsList
+      * SearchResultItem: _Represents each individual search result card_
    * `/Enitity_Forms`
       * EmployeeForm: _Used for both add new employee and edit employee_
       * OfficeForm
