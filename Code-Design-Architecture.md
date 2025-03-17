@@ -22,12 +22,12 @@ Summarized below is the code design/architecture followed in this project repo:
    * `/Search`
       * Search
       * FilterTags
-      * SearchResult: Represents each individual search result card
+      * SearchResult: _Represents each individual search result card_
    * `/Enitity_Forms`
-      * EmployeeForm: Used for both add new employee and edit employee
+      * EmployeeForm: _Used for both add new employee and edit employee_
       * OfficeForm
-   * ModalDialog: Used for both add and edit modals
-   * EditModal: Used for both offices and employees
+   * ModalDialog: _Used for both add and edit modals_
+   * EditModal: _Used for both offices and employees_
    * DeleteAlertDialog
 
 6. **Types**
