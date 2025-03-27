@@ -33,4 +33,17 @@ Summarized below is the code design/architecture followed in this project repo:
 
 6. **Types**
    * `Entity.ts`
+   * Employee
 
+     Employee type isn't explicitly defined. We use the Model Employee available from `@prisma/client`
+
+     ``` 
+     {
+         employee_id: string
+         first_name: string
+         middle_name: string | null
+         last_name: string
+         office_number: string
+         notes: string | null
+     } | undefined
+     ```
