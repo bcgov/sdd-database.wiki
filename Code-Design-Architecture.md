@@ -33,6 +33,15 @@ Summarized below is the code design/architecture followed in this project repo:
 
 6. **Types**
    * `Entity.ts`
+     
+     ```
+     (Employee & {
+         type: "employee"
+     }) | (Office & {
+         type: "office"
+     })
+     ```
+
    * Employee
 
      Employee type isn't explicitly defined. We use the Model Employee available from `@prisma/client`
