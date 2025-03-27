@@ -69,3 +69,28 @@ Summarized below is the code design/architecture followed in this project repo:
          postal_code: string
      } | undefined
      ```
+
+   * selectedSearchResult
+
+     ```
+     (
+         {
+             employee_id: string;
+             first_name: string;
+             middle_name: string | null;
+             last_name: string;
+             office_number: string;
+             notes: string | null;
+             type: "employee";
+         }
+         |
+         {
+             office_number: string;
+             notes: string | null;
+             office_name: string;
+             postal_code: string;
+             type: "office";
+          }
+      )
+      | undefined
+    ```
