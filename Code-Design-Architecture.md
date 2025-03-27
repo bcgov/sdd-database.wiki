@@ -56,3 +56,16 @@ Summarized below is the code design/architecture followed in this project repo:
          notes: string | null
      } | undefined
      ```
+
+   * Office
+
+     Office type isn't explicitly defined. We use the Model Office available from `@prisma/client`
+
+     ``` 
+     {
+         office_number: string
+         notes: string | null
+         office_name: string
+         postal_code: string
+     } | undefined
+     ```
