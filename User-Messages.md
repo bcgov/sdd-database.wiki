@@ -1,10 +1,14 @@
-# Callout
+# Callouts
 
 ## Editing Modal
 
 **Info**
 
 > Edit below information as you want and then click 'Save'. You should see a Success Alert message on the Home Screen.
+
+## Assign Office
+
+> Click on Assign Office to select an office for this employee. Note that the selected office will only be linked on clicking the Save button below
 
 # Alerts
 
