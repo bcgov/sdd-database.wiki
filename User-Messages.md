@@ -1,3 +1,11 @@
+# Callout
+
+## Editing Modal
+
+**Info**
+
+> Edit below information as you want and then click 'Save'. You should see a Success Alert message on the Home Screen.
+
 # Alerts
 
 ## Add New Employee
