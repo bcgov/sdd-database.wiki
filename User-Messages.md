@@ -10,6 +10,10 @@
 
 > Click on Assign Office to select an office for this employee. Note that the selected office will only be linked on clicking the Save button below
 
+**Info**
+
+> You can look up the employee's office using the search box. Once you have it, click the Assign button next to it.
+
 # Alerts
 
 ## Add New Employee
