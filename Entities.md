@@ -4,4 +4,4 @@ The following table depicts various user actions permissible for each entity on 
 |-------------|:---:|:----:|:------:|
 | Employee    | ✅  | ✅   | ✅     |
 | Office      | ❌  | ✅   | ❌     |
-| Workstation | ✅  | ✅   | ✅     |
+| Workstation | ✅  | ✅   | ❌     |
