@@ -1,11 +1,23 @@
-Summarized below is the code design/architecture followed in this project repo:
+# Code Architecture Overview
 
-1. **`src/app/page.tsx`**
-   * Overall JSX (and layout) of the application
+This section explains the core architectural decisions and how responsibilities are split across files. Each link takes you to a detailed explanation.
 
-2. **Custom Hooks (`src/hooks/`)**
-   * Abstracts out business logic and state management from the main `page.tsx`
-   * `useEmployeeActions.ts`
+---
+
+## 📌 Files and Responsibilities
+
+### [`Page.tsx`](./Page.md)
+- Main JSX layout of the app
+- Handles modal rendering and wiring up callbacks like `onSuccess`, `onError`
+
+---
+
+### [`Hooks`](./Hooks.md)
+- Houses all custom logic for search, alerts, modals, and form callbacks
+- Keeps `page.tsx` minimal and declarative
+
+---
+
 
 3. **Actions Layer (`src/actions/`)**
    * Thin intermediary layer between UI (, business logic) and Database layer
